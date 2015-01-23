@@ -1,4 +1,4 @@
-## Properties
+### Properties
 
 ```swift
 var value: CGFloat
