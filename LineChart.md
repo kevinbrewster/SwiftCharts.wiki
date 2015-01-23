@@ -1,4 +1,4 @@
-## Properties
+### Properties
 
 ```swift
 var datasets: [Dataset]
@@ -29,7 +29,7 @@ var animationTimingFunction: CAMediaTimingFunction
 
 ***
 
-## Methods
+### Methods
 
 ```swift
 func closestPointTo(refPoint: CGPoint) -> Point?
