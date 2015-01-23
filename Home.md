@@ -2,11 +2,11 @@ Welcome to the SwiftCharts wiki!
 
 * LineChartView
 
-* LineChart
-    - Dataset
-    - Point
-    - Axis
-    - Tick
+* **[LineChart](https://github.com/kevinbrewster/SwiftCharts/wiki/LineChart)**
+    - **[Dataset](https://github.com/kevinbrewster/SwiftCharts/wiki/Dataset)**
+    - **[Point](https://github.com/kevinbrewster/SwiftCharts/wiki/Point)**
+    - **[Axis](https://github.com/kevinbrewster/SwiftCharts/wiki/Axis)**
+    - **[Tick](https://github.com/kevinbrewster/SwiftCharts/wiki/Tick)**
 
 ~~~swift
 let view = LineChartView()
