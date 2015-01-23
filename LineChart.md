@@ -10,7 +10,7 @@ var datasets: [Dataset]
 ```swift
 var title: CATextLayer
 ```
-> Edit as you would any CATextLayer. For example, you can change the string, font, fontSize, foregroundColor properties.
+> Edit as you would any [CATextLayer](https://developer.apple.com/library/ios/documentation/GraphicsImaging/Reference/CATextLayer_class/index.html). For example, you can change the string, font, fontSize, foregroundColor properties.
 
 ***
 
