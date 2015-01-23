@@ -1,5 +1,5 @@
 # Installation
-1. Download just the LineChart.swift file, or download the example project (which includes various examples for both Mac and iOS).
+1. Download just the [LineChart.swift](https://raw.githubusercontent.com/kevinbrewster/SwiftCharts/master/SwiftCharts/LineChart.swift) file, or download the [example project](https://github.com/kevinbrewster/SwiftCharts/zipball/master) (which includes various examples for both Mac and iOS).
 2. Drag LineChart.swift into your Xcode project
 
 # Examples
